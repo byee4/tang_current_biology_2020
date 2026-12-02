@@ -1,0 +1,51 @@
+#!/usr/bin/env eCLIP_singleend
+
+### eCLIP_singleend ###
+### wf_get_peaks_scatter_se.cwl ###
+
+dataset: CAR1
+
+species: ce10
+
+chrom_sizes:
+  class: File
+  path: inputs/ce10.chrom.sizes
+
+speciesGenomeDir:
+  class: Directory
+  path: inputs/star
+
+repeatElementGenomeDir:
+  class: Directory
+  path: inputs/STAR_fixed
+
+samples:
+  - 
+    - ip_read:
+      name: CZ25180_IP
+      read1:
+        class: File
+        path: inputs/CZ25180_S1_L008_R1_001.fastq.gz
+
+    - input_read:
+      name: CZ25180_INPUT
+      read1:
+        class: File
+        path: inputs/CZ25180_S1_L008_R1_001.fastq.gz
+
+  - 
+    - ip_read:
+      name: CZ26430_IP
+      read1:
+        class: File
+        path: inputs/CZ26430_S2_L008_R1_001.fastq.gz
+
+    - input_read:
+      name: CZ26430_INPUT
+      read1:
+        class: File
+        path: inputs/CZ26430_S2_L008_R1_001.fastq.gz
+
+adapters:
+  class: File
+  path: inputs/a_adapters.fasta

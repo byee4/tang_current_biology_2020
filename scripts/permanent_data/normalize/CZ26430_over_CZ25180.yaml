@@ -1,0 +1,13 @@
+#!/usr/bin/env input_normalize
+
+samples:
+  -
+    ip_bed:
+      class: File
+      path: inputs/CAR1.CZ26430_IP.umi.r1TrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.peakClusters.bed
+    ip_bam:
+      class: File
+      path: inputs/CAR1.CZ26430_IP.umi.r1TrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.bam
+    input_bam:
+      class: File
+      path: inputs/CAR1.CZ25180_IP.umi.r1TrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.bam
